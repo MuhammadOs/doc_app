@@ -13,14 +13,34 @@ class TextStyles {
     fontWeight: FontWeight.w700,
     color: ColorsManager.mainBlue,
   );
-  static TextStyle font10GrayRegular = TextStyle(
-    fontSize: 10.sp,
+  static TextStyle font24BlueBold = TextStyle(
+    fontSize: 24.sp,
+    fontWeight: FontWeight.w700,
+    color: ColorsManager.mainBlue,
+  );
+  static TextStyle font9GrayRegular = TextStyle(
+    fontSize: 9.sp,
     fontWeight: FontWeight.w400,
     color: ColorsManager.gray,
   );
-  static TextStyle font16WhiteSemiBold = TextStyle(
-    fontSize: 16.sp,
+  static TextStyle font9BlueRegular = TextStyle(
+    fontSize: 9.sp,
+    fontWeight: FontWeight.w400,
+    color: ColorsManager.mainBlue,
+  );
+  static TextStyle font13WhiteSemiBold = TextStyle(
+    fontSize: 13.sp,
     fontWeight: FontWeight.w600,
     color: Colors.white,
+  );
+  static TextStyle font12hintGrayRegular = TextStyle(
+    fontSize: 12.sp,
+    fontWeight: FontWeight.w400,
+    color: ColorsManager.hintGray,
+  );
+  static TextStyle font9BlackBold = TextStyle(
+    fontSize: 9.sp,
+    fontWeight: FontWeight.w700,
+    color: Colors.black,
   );
 }

@@ -1,7 +1,9 @@
+import 'package:docdoc/core/helpers/extensions.dart';
+import 'package:docdoc/core/routing/routes.dart';
 import 'package:docdoc/core/theming/styles.dart';
+import 'package:docdoc/core/widgets/custom_button.dart';
 import 'package:docdoc/features/onboarding/widgets/doc_logo_and_name.dart';
 import 'package:docdoc/features/onboarding/widgets/doctor_image_and_text.dart';
-import 'package:docdoc/features/onboarding/widgets/get_started_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
@@ -30,7 +32,12 @@ class OnboardingScreen extends StatelessWidget {
                         textAlign: TextAlign.center,
                       ),
                       SizedBox(height: 20.h),
-                      const GetStartedButton(),
+                      CustomButton(
+                        buttonText: "Get Started",
+                        onPressed: () {
+                          context.pushNamed(Routes.loginScreen);
+                        },
+                      ),
                     ],
                   ),
                 ),

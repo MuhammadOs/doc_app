@@ -37,3 +37,5 @@ flutter_native_splash:
   
   #! ANDROID 12+ configuration:
   android_12:
+    color: "#ffffff"
+    image: assets/images/doc_logo.png

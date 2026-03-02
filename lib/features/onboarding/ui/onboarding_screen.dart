@@ -14,7 +14,7 @@ class OnboardingScreen extends StatelessWidget {
       body: SafeArea(
         child: SingleChildScrollView(
           child: Padding(
-            padding: EdgeInsets.only(top: 30.h, bottom: 30.h),
+            padding: EdgeInsets.only(top: 20.h, bottom: 20.h),
             child: Column(
               children: [
                 const DocLogoAndName(),
@@ -25,11 +25,11 @@ class OnboardingScreen extends StatelessWidget {
                   child: Column(
                     children: [
                       Text(
-                        "Manage and schedule all of your medical appointments easily\nwith Docdoc to get a new experience.",
-                        style: TextStyles.font10GrayRegular,
+                        "Manage and schedule all of your medical appointments easily with Docdoc to get a new experience.",
+                        style: TextStyles.font9GrayRegular,
                         textAlign: TextAlign.center,
                       ),
-                      SizedBox(height: 30.h),
+                      SizedBox(height: 20.h),
                       const GetStartedButton(),
                     ],
                   ),

@@ -13,8 +13,8 @@ class TextStyles {
     fontWeight: FontWeight.w700,
     color: ColorsManager.mainBlue,
   );
-  static TextStyle font10GrayRegular = TextStyle(
-    fontSize: 10.sp,
+  static TextStyle font9GrayRegular = TextStyle(
+    fontSize: 9.sp,
     fontWeight: FontWeight.w400,
     color: ColorsManager.gray,
   );
